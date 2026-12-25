@@ -1,0 +1,8 @@
+TAX INVOICE (DEMO DATA - FICTIONAL)
+Vendor: Fictional Foods Ltd
+Invoice #: FF-2048
+Invoice Date: 2026-12-15
+GSTIN: 27DEMOC0000C3Z7
+Taxable Value: ₹25,000.00
+IGST @ 18%: ₹4,500.00
+Grand Total: ₹29,500.00

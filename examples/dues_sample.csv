@@ -1,0 +1,4 @@
+customer,phone,amount,due_date,invoice_no
+Gupta Stores,9876543210,"₹15,225",25-12-2026,INV-101
+Verma Traders,9812345678,5000,18-12-2026,INV-098
+City Clinic,9900011122,7500,02-01-2027,INV-104

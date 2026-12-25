@@ -1,0 +1,8 @@
+TAX INVOICE (DEMO DATA - FICTIONAL)
+Vendor: Mismatch Traders
+Bill No: MT-2026/105
+Date: 12/12/2026
+GSTIN: 09DEMOB0000B2Z6
+Subtotal: Rs 8,000.00
+GST (18%): Rs 1,440.00
+Total: Rs 9,940.00

@@ -1,0 +1,9 @@
+TAX INVOICE (DEMO DATA - FICTIONAL)
+Vendor: Demo Packaging Co
+Invoice No: INV-101
+Date: 05-12-2026
+GSTIN: 09DEMOA0000A1Z5
+Subtotal: Rs 10,000.00
+CGST (9%): Rs 900.00
+SGST (9%): Rs 900.00
+Total: Rs 11,800.00

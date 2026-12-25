@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "FlowKaro: open-source automation toolkit for Indian small businesses"
+message: "If FlowKaro saves your shop manual kaam, please cite it."
+type: software
+authors:
+  - name: "Varun"
+    alias: "YOUR_GITHUB_USERNAME"
+repository-code: "https://github.com/YOUR_GITHUB_USERNAME/flowkaro"
+license: MIT
+version: 0.1.0
+keywords:
+  - india
+  - small-business
+  - automation
+  - gst
+  - upi
+  - whatsapp
