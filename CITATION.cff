@@ -4,8 +4,8 @@ message: "If FlowKaro saves your shop manual kaam, please cite it."
 type: software
 authors:
   - name: "Varun"
-    alias: "YOUR_GITHUB_USERNAME"
-repository-code: "https://github.com/YOUR_GITHUB_USERNAME/flowkaro"
+    alias: "varhackssd1"
+repository-code: "https://github.com/varhackssd1/flowkaro"
 license: MIT
 version: 0.1.0
 keywords:

@@ -22,7 +22,7 @@ person are welcome.
 ## Dev setup
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/flowkaro
+git clone https://github.com/varhackssd1/flowkaro
 cd flowkaro
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[excel,dev]"

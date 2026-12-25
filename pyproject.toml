@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -7,7 +7,7 @@ name = "flowkaro"
 version = "0.1.0"
 description = "Open-source automation toolkit for Indian small businesses: GST invoices, UPI links, WhatsApp templates, payment reminders, sales reports."
 readme = "README.md"
-license = { text = "MIT" }
+license = "MIT"
 requires-python = ">=3.10"
 authors = [{ name = "Varun" }]
 keywords = ["india", "small-business", "automation", "gst", "upi", "whatsapp", "invoice", "hinglish"]
@@ -15,7 +15,6 @@ classifiers = [
     "Development Status :: 3 - Alpha",
     "Intended Audience :: Developers",
     "Intended Audience :: End Users/Desktop",
-    "License :: OSI Approved :: MIT License",
     "Programming Language :: Python :: 3",
     "Topic :: Office/Business :: Financial :: Accounting",
     "Topic :: Utilities",
@@ -31,9 +30,9 @@ dev = ["pytest>=8", "openpyxl>=3.1"]
 flowkaro = "flowkaro.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/YOUR_GITHUB_USERNAME/flowkaro"
-Repository = "https://github.com/YOUR_GITHUB_USERNAME/flowkaro"
-Issues = "https://github.com/YOUR_GITHUB_USERNAME/flowkaro/issues"
+Homepage = "https://github.com/varhackssd1/flowkaro"
+Repository = "https://github.com/varhackssd1/flowkaro"
+Issues = "https://github.com/varhackssd1/flowkaro/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]
